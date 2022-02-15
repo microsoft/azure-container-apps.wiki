@@ -13,7 +13,7 @@ Starting as early as 07 Feb 2022, you may encounter errors when attempting to pe
 - You can re-apply secrets in one of the following ways:
 
 ### ARM Template
-- Re-Run your Original ARM Template, this should reset the overridden secrets. eg:
+- Re-Run your Original ARM Template, this should reset the overridden secrets. eg: Notice the secrets section referencing ARM Parameters
 
 ```
 {
@@ -73,7 +73,7 @@ Starting as early as 07 Feb 2022, you may encounter errors when attempting to pe
 
 ### Azure CLI:
 
-- You can run the Azure CLI command to replace secret values as a comma separated `Key=Values` string. eg: `"Key=Value, Key2=Value2, Key3=Value3"`
+- You can run the Azure CLI command to replace secret values as a comma-separated `Key=Values` string. eg: `"Key=Value, Key2=Value2, Key3=Value3"`
 ```
 az containerapp update `
   --resource-group "my-resource-group" `
