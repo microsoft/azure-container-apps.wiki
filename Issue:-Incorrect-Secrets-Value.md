@@ -86,6 +86,8 @@ az containerapp update `
 
 - Navigate to your container app on Azure Portal, choose `Secrets` from the side menu, and click on the `Edit` button. Update the Secret Value and Click `Save`
 
+[[https://github.com/microsoft/azure-container-apps/blob/main/docs/images/Secrets-change-steps-portal.png|alt=octocat]]
+
 
 # How can I file an issue?
 If you have any questions or concerns, please open a support case through the Azure Portal at [aka.ms/azsupt](aka.ms/azsupt) or open an issue in [Azure Container Apps Issues](https://github.com/microsoft/azure-container-apps/issues) for any issues encountered on this regard.
