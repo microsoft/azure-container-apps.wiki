@@ -90,7 +90,7 @@ az containerapp update `
 
 
 # How can I file an issue?
-If you have any questions or concerns, please open a support case through the Azure Portal at [aka.ms/azsupt](aka.ms/azsupt) or open an issue in [Azure Container Apps Issues](https://github.com/microsoft/azure-container-apps/issues) for any issues encountered on this regard.
+If you have any questions or concerns, please open a support case through the Azure Portal at [aka.ms/azsupt](https://aka.ms/azsupt) or open an issue in [Azure Container Apps Issues](https://github.com/microsoft/azure-container-apps/issues) for any issues encountered on this regard.
 
 <br /><br />
 Thanks,<br />
