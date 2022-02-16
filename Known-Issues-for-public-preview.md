@@ -8,4 +8,4 @@
 - We are currently working to document the necessary traffic requirements and firewalls rules for ensuring successful Container Apps deployments into virtual networks with "deny-all" default configuration. We will be documenting known dependencies here until we integrate the full list of egress rules into the Microsoft Docs. 
 
 ## Incorrect Secret Values
-- Please refer to [Reapply your secrets to your Azure Container Apps #114](https://github.com/microsoft/azure-container-apps/issues/114)
+- Please refer [Reapply your secrets to your Azure Container Apps #114](https://github.com/microsoft/azure-container-apps/issues/114)
