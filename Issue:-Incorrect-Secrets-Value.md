@@ -94,5 +94,5 @@ If you have any questions or concerns, please open a support case through the Az
 
 <br /><br />
 Thanks,<br />
-App Service Container Apps team,<br />
+Azure Container Apps team,<br />
 Microsoft.
