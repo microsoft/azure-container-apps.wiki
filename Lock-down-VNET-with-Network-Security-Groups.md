@@ -28,16 +28,16 @@ UDP | 123 | * | NTP server. If using firewall, allow list ntp.ubuntu.com:123
 
 #### FQDN dependencies
 ----------------------------------------------
-FQDN | Port | Description
+FQDN | Protocol | Port | Description
 -----|------|---------------------------------
-*.hcp.<region>.azmk8s.io | HTTPS:443 | Required for Internal AKS secure connection between nodes and control plane
-mcr.microsoft.com | HTTPS:443 |	Required to access images in Microsoft Container Registry (MCR). This registry contains first-party images/charts (for example, coreDNS, etc.). These images are required for the correct creation and functioning of the cluster, including scale and upgrade operations.
-*.data.mcr.microsoft.com | HTTPS:443 | Required for MCR storage backed by the Azure content delivery network (CDN).
-management.azure.com | 	HTTPS:443 | Required for Kubernetes operations against the Azure API.
-login.microsoftonline.com | HTTPS:443 |	Required for Azure Active Directory authentication.
-packages.microsoft.com	| HTTPS:443 | This address is the Microsoft packages repository used for cached apt-get operations. Example packages include Moby, PowerShell, and Azure CLI.
-acs-mirror.azureedge.net | HTTPS:443 | This address is for the repository required to download and install required binaries like kubenet and Azure CNI.
-dc.services.visualstudio.com | HTTPS:443 | This endpoint is used for metrics and monitoring telemetry using Azure Monitor.
-*.ods.opinsights.azure.com | HTTPS:443 | This endpoint is used by Azure Monitor for ingesting log analytics data.
-*.oms.opinsights.azure.com | HTTPS:443 | This endpoint is used by omsagent, which is used to authenticate the log analytics service.
-*.monitoring.azure.com | HTTPS:443 | This endpoint is used to send metrics data to Azure Monitor.
+*.hcp.<region>.azmk8s.io | HTTPS | 443 | Required for Internal AKS secure connection between nodes and control plane
+mcr.microsoft.com | HTTPS | 443 |	Required to access images in Microsoft Container Registry (MCR). This registry contains first-party images/charts (for example, coreDNS, etc.). These images are required for the correct creation and functioning of the cluster, including scale and upgrade operations.
+*.data.mcr.microsoft.com | HTTPS | 443 | Required for MCR storage backed by the Azure content delivery network (CDN).
+management.azure.com | 	HTTPS | 443 | Required for Kubernetes operations against the Azure API.
+login.microsoftonline.com | HTTPS | 443 |	Required for Azure Active Directory authentication.
+packages.microsoft.com	| HTTPS | 443 | This address is the Microsoft packages repository used for cached apt-get operations. Example packages include Moby, PowerShell, and Azure CLI.
+acs-mirror.azureedge.net | HTTPS | 443 | This address is for the repository required to download and install required binaries like kubenet and Azure CNI.
+dc.services.visualstudio.com | HTTPS | 443 | This endpoint is used for metrics and monitoring telemetry using Azure Monitor.
+*.ods.opinsights.azure.com | HTTPS | 443 | This endpoint is used by Azure Monitor for ingesting log analytics data.
+*.oms.opinsights.azure.com | HTTPS | 443 | This endpoint is used by omsagent, which is used to authenticate the log analytics service.
+*.monitoring.azure.com | HTTPS | 443 | This endpoint is used to send metrics data to Azure Monitor.
