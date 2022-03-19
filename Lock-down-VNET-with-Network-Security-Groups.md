@@ -13,8 +13,8 @@ It is still possible to lock down via NSGs to more restrictive rules than the de
 -----------------------------------------------
 Protocol | Port | ServiceTag | Description |
 ---------| -----| --------------|-------------|
-UDP | 1194 | AzureCloud.<region> | Required for Internal AKS secure connection between underlying nodes and control plane.
-TCP | 9000 | AzureCloud.<region> | Required for Internal AKS secure connection between underlying nodes and control plane
+UDP | 1194 | AzureCloud.[region] | Required for Internal AKS secure connection between underlying nodes and control plane. Replace [region] with the region where Container Apps was deployed.
+TCP | 9000 | AzureCloud.[region] | Required for Internal AKS secure connection between underlying nodes and control plane. Replace [region] with the region where Container Apps was deployed.
 TCP | 443 | AzureMonitor | Allows outbound calls to Azure Monitor
 
 #### The allow rules with wild card IP rules are below. Since these rules require allowing all IPs, it is recommended customers use a Firewall solution to lock down to specific FQDNs
@@ -26,10 +26,10 @@ TCP | 443 | * | Allow All outbound on port 443 provides a way to allow all FQDN 
 UDP | 123 | * | NTP server. If using firewall, allow list ntp.ubuntu.com:123
 
 
-#### FQDN dependencies
+#### FQDN dependencies for firewall configuration
 ----------------------------------------------
 FQDN | Protocol | Port | Description
------|------|---------------------------------
+-----|------|----------|-----------------------
 *.hcp.<region>.azmk8s.io | HTTPS | 443 | Required for Internal AKS secure connection between nodes and control plane
 mcr.microsoft.com | HTTPS | 443 |	Required to access images in Microsoft Container Registry (MCR). This registry contains first-party images/charts (for example, coreDNS, etc.). These images are required for the correct creation and functioning of the cluster, including scale and upgrade operations.
 *.data.mcr.microsoft.com | HTTPS | 443 | Required for MCR storage backed by the Azure content delivery network (CDN).
