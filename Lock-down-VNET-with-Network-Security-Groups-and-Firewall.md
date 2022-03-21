@@ -24,8 +24,8 @@ Protocol | Port | IP | Description |
 ---------| -----| --------------|-------------|
 TCP | 443 | * | Allow All outbound on port 443 provides a way to allow all FQDN based outbound dependencies which do not have a static IP
 UDP | 123 | * | NTP server. If using firewall, allow list ntp.ubuntu.com:123
-Any | * | Control Plan Subnet Address Space | Allow communication between IPs in the control plane subnet. (This would have been passed to creation of the container app environment.)
-Any | * | App Subnet Address Space | Allow communication between nodes in the App subnet. (This would have been passed to creation of the container app environment.)
+Any | * | Control Plan Subnet Address Space | Allow communication between IPs in the control plane subnet. (This would have been passed to creation of the container app environment. e.g. 10.0.0.0/21)
+Any | * | App Subnet Address Space | Allow communication between nodes in the App subnet. (This would have been passed to creation of the container app environment. 10.0.8.0/21)
 
 #### FQDN dependencies for firewall configuration
 ----------------------------------------------
