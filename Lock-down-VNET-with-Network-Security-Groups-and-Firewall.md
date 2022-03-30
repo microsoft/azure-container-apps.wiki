@@ -8,7 +8,12 @@ Some of the outbound dependencies required for an AKS cluster to be functional a
 
 It is still possible to lock down via NSGs to more restrictive rules than the default rules on a Network Security Group. The recommended practice is to lock down the cluster with a combination of NSGs and Firewall to fully secure the cluster.
 
-#### The allow rules with ServiceTags needed on NSG are
+
+#### The inbound allow rules needed on the NSG are
+Any | * | Control Plan Subnet Address Space | Allow communication between IPs in the control plane subnet. (This would have been passed to creation of the container app environment. e.g. 10.0.0.0/21)
+Any | * | App Subnet Address Space | Allow communication between nodes in the App subnet. (This would have been passed to creation of the container app environment. 10.0.8.0/21)
+
+#### The outbound allow rules with ServiceTags needed on NSG are
 
 -----------------------------------------------
 Protocol | Port | ServiceTag | Description |
@@ -17,7 +22,7 @@ UDP | 1194 | AzureCloud.[region] | Required for Internal AKS secure connection b
 TCP | 9000 | AzureCloud.[region] | Required for Internal AKS secure connection between underlying nodes and control plane. Replace [region] with the region where Container Apps was deployed.
 TCP | 443 | AzureMonitor | Allows outbound calls to Azure Monitor
 
-#### The allow rules with wild card IP rules are below. Since these rules require allowing all IPs, it is recommended customers use a Firewall solution to lock down to specific FQDNs
+#### The outbound allow rules with wild card IP rules are below. Since these rules require allowing all IPs, it is recommended customers use a Firewall solution to lock down to specific FQDNs
 
 -----------------------------------------------
 Protocol | Port | IP | Description |
@@ -27,7 +32,7 @@ UDP | 123 | * | NTP server. If using firewall, allow list ntp.ubuntu.com:123
 Any | * | Control Plan Subnet Address Space | Allow communication between IPs in the control plane subnet. (This would have been passed to creation of the container app environment. e.g. 10.0.0.0/21)
 Any | * | App Subnet Address Space | Allow communication between nodes in the App subnet. (This would have been passed to creation of the container app environment. 10.0.8.0/21)
 
-#### FQDN dependencies for firewall configuration
+#### Outbound FQDN dependencies for firewall configuration
 ----------------------------------------------
 FQDN | Protocol | Port | Description
 -----|------|----------|-----------------------
