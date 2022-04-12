@@ -39,7 +39,7 @@ Any | * | App Subnet Address Space | Allow communication between nodes in the Ap
 ----------------------------------------------
 FQDN | Protocol | Port | Description
 -----|------|----------|-----------------------
-*.hcp.<region>.azmk8s.io | HTTPS | 443 | Required for Internal AKS secure connection between nodes and control plane
+*.hcp.[region].azmk8s.io | HTTPS | 443 | Required for Internal AKS secure connection between nodes and control plane
 mcr.microsoft.com | HTTPS | 443 |	Required to access images in Microsoft Container Registry (MCR). This registry contains first-party images/charts (for example, coreDNS, etc.). These images are required for the correct creation and functioning of the cluster, including scale and upgrade operations.
 *.data.mcr.microsoft.com | HTTPS | 443 | Required for MCR storage backed by the Azure content delivery network (CDN).
 management.azure.com | 	HTTPS | 443 | Required for Kubernetes operations against the Azure API.
