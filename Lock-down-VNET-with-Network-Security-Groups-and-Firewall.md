@@ -10,6 +10,9 @@ It is still possible to lock down via NSGs to more restrictive rules than the de
 
 
 #### The inbound allow rules needed on the NSG are
+-----------------------------------------------
+Protocol | Port | ServiceTag | Description |
+---------| -----| --------------|-------------|
 Any | * | Control Plan Subnet Address Space | Allow communication between IPs in the control plane subnet. (This would have been passed to creation of the container app environment. e.g. 10.0.0.0/21)
 Any | * | App Subnet Address Space | Allow communication between nodes in the App subnet. (This would have been passed to creation of the container app environment. 10.0.8.0/21)
 
