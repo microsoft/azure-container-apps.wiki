@@ -9,3 +9,6 @@ Yes, you can. Using Azure CLI, run `az containerapp github-action -h` to see the
 
 ## Can I import my Azure Container Apps API from the context of API Management?
 Yes, you can.
+
+## Where does Azure Container Apps store customer data?
+Azure Container Apps does not move or store customer data out of the region it's deployed in.
