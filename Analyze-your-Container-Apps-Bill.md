@@ -4,10 +4,10 @@ This wiki page provides guidance on how to get a more detailed breakdown of your
 
 1. Navigate to your subscription and click on the **Cost analysis** tab in the left-hand blade.
 
-2. Under **View** select **Daily costs** to get a breakdown of your Azure Subscription's bill by day.
+2. Under **View** select **Daily costs** to get a breakdown of your Azure Subscription's bill by day. 
    <img width="712" alt="Step 2" src="https://github.com/microsoft/azure-container-apps/assets/69606408/b8fc3db2-19f9-4433-96a1-93b5af8345a7">
 
-3. Set the time range to the dates for which you would like to learn more about your bill. Then, select **Add filter**.
+3. Set the time range to the dates for which you would like to learn more about your bill. Then, select **Add filter**. 
    <img width="617" alt="Step 3" src="https://github.com/microsoft/azure-container-apps/assets/69606408/f7ea274c-741c-44ca-90aa-a8d4e78100d3">
 
 4. In the dropdown menu, select **Resource** and then select your Container Apps resource. Select the green checkmark to confirm your filter.
