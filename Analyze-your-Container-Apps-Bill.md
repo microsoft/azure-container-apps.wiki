@@ -1,5 +1,3 @@
-# Analyze your Container Apps Bill
-
 This wiki page provides guidance on how to get a more detailed breakdown of your Azure Container Apps bill.
 
 ## Steps
