@@ -1,4 +1,4 @@
-This wiki page provides guidance on how to get a more detailed breakdown of your Azure Container Apps bill.
+This wiki page provides guidance on how to get a more detailed breakdown of your Azure Container Apps bill using the [Azure Portal](https://portal.azure.com/).
 
 ## Steps
 
