@@ -17,7 +17,6 @@ This wiki page provides guidance on how to get a more detailed breakdown of your
 <img width="768" alt="Step 4" src="https://github.com/microsoft/azure-container-apps/assets/69606408/2c0de948-485d-401e-bbe2-fe94743f2c7b">
 
 5. In the graph, select group by **Meter**. This will show the breakdown of your Azure Container Apps resource’s bill by meters such as vCPU and memory.
-
 <img width="773" alt="Step 5" src="https://github.com/microsoft/azure-container-apps/assets/69606408/fddd6d0d-cea0-4050-bf82-5011027c1b6e">
 
 6. You can now add additional filters to understand more about how your container apps are being billed by meter. For example, to understand how your container app is being billed for active vCPU, add filter, select **Meter** from the dropdown, and select **Standard vCPU Active Usage**.
