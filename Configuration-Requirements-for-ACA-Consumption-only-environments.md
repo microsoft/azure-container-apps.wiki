@@ -1,0 +1,26 @@
+
+_This article only applies for ACA Consumption Only environments with custom VNET (Bring Your Own VNET). This doesn't apply for Workload Profile based environments._
+
+### Introduction
+
+Azure Container Apps Consumption Only environments require the following configuration to fully function and be managed by Azure. In the event any of these requirements are not met, environments will stop working. When it happens for a long time, it will be suspended.
+
+### Requirements
+
+1. AAD application `Microsoft Azure Container Apps - Data Plane` requires Contributor access to the `MC_` resource group corresponding to the ACA Environment. To find the `MC_` resource group corresponding to the ACA environment, please search for resource groups with `tag = ACA environment name.`. See image below for reference.
+> <img width="1123" alt="image" src="https://github.com/microsoft/azure-container-apps/assets/22509873/af4870db-b4ba-41d6-b101-a5e9550b821a">
+
+Confirm that the AAD application shows up as Contributor to the Resource Group as shown below.
+> <img width="1112" alt="image" src="https://github.com/microsoft/azure-container-apps/assets/22509873/b6150c32-3615-4eae-ae9d-e9a27a9fc58d">
+
+
+2. The address range in the subnet used for ACA environment must not overlap with other subnets in the VNET.
+
+3. The Subnet and User Defined Routes configuration must adhere to the conditions listed in this document. [Securing a custom VNET](https://learn.microsoft.com/en-us/azure/container-apps/firewall-integration)
+
+
+### Mitigations
+
+Depending on which violation occurred, you can take the appropriate remediation. For instance, if the `MC_` resource group was modified to remove the [`Microsoft Azure Container Apps - Data Plane`](https://ms.portal.azure.com/#view/Microsoft_AAD_IAM/ManagedAppMenuBlade/~/Overview/objectId/f48ea613-e991-46ef-a7b0-91f8d50b5ce4/appId/3734c1a4-2bed-4998-a37a-ff1a9e7bf019), it can be added back by user with Subscription or Resource Group contributor access.
+If the User Defined Routes are not compliant with the requirements, please take appropriate action to resolve those. User may also choose to recreate the environment with Workload Profiles which has more advanced networking capabilities and UDR support.
+
