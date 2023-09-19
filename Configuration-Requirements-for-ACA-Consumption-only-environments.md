@@ -25,5 +25,5 @@ Depending on which violation occurred, you can take the appropriate remediation.
 1. if the `MC_` resource group was modified to remove the [`Microsoft Azure Container Apps - Data Plane`](https://ms.portal.azure.com/#view/Microsoft_AAD_IAM/ManagedAppMenuBlade/~/Overview/objectId/f48ea613-e991-46ef-a7b0-91f8d50b5ce4/appId/3734c1a4-2bed-4998-a37a-ff1a9e7bf019), it can be added back by user with Subscription or Resource Group contributor access.
 2. If the User Defined Routes are not compliant with the requirements, please take appropriate action to resolve those. User may also choose to recreate the environment with Workload Profiles which has more advanced networking capabilities and UDR support.
 [Control outbound traffic with user defined routes](https://learn.microsoft.com/en-us/azure/container-apps/user-defined-routes)
-3. If you have an NSG that is not compliant with the requirements, please take appropriate action to resolve those [NSG Allow Rules](https://learn.microsoft.com/en-us/azure/container-apps/firewall-integration#nsg-allow-rules)
+3. If you have a NSG that is not compliant with the requirements, please take appropriate action to resolve those [NSG Allow Rules](https://learn.microsoft.com/en-us/azure/container-apps/firewall-integration#nsg-allow-rules)
 
