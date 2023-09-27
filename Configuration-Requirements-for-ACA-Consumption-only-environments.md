@@ -24,6 +24,8 @@ Confirm that the AAD application shows up as Contributor to the Resource Group a
 
 6. Azure Policies which enforce a specific naming scheme for resource groups are not supported for ACA Consumption-only environments.
 
+7. Placing locks on the `MC_` resource group or any resources within the resource group is not supported.
+
 
 ### Mitigations
 
@@ -35,4 +37,5 @@ Depending on which violation occurred, you can take the appropriate remediation.
 4. Disable policies which block the creation of public IP addresses, or add an exemption for the `MC_` resource group for the policy.
 5. Update the tags on your ACA environment to include the tags required by your Azure Policies so they can be propagated to the `MC_` resource group by the platform. Tags that are added directly to the `MC_` resource group may not be persisted.
 6. Disable policies which enforce naming conventions for resource groups, or add an exemption for the `MC_` resource group. User may also choose to recreate the environment with Workload Profiles and use the `infrastructureResourceGroup` property to specify a custom name for the platform-managed resource group.
+7. Remove any locks that you have placed on the `MC_` resource group or any resources within the resource group.
 
