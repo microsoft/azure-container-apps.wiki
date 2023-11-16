@@ -9,4 +9,4 @@ To see the impact of the billing fix, follow these steps.
 
 3. In the search bar under _Container Apps Diagnostics_, enter _Usage Quantity With Replicas_, and select the detector.
 
-4. Set the time range to Oct 31st, 2023 12:00 UTC - Nov 1st, 2023 12:00 UTC. This will give a view of before and after the fix to see how the emitted amounts have changed with the fix.
+4. Set the start date of the time range to Nov 3rd, 2023 12:00 UTC. This will give a view of before and after the fix to see how the emitted amounts have changed with the fix as the detector shows 1 week up to the start date provided.
